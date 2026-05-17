@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<title>WeRecyle</title>
+    <header>
+        <h1>WeRecycle</h1>
+        <p>First Ever Formal Recyler in Phnom Penh City</p>
+    </header><br>    
+    <main>
+        <div class="card">
+            <h2>Our Activity</h2>
+            <img src="Recycle poster.jpeg" width="500px" height="700px">
+        </div>
+        <div class="card">
+
+            <table style="background-color: #7da17c;" border="1" cellspacing="0" cellpadding="8" bordercolor="#283618">
+                <tr>                                       
+                    <th rowspan="2">Type</th>
+                    <th colspan="2">PickUp Time</th>
+                    <th rowspan="2">Price</th>
+                </tr> 
+                <tr>
+                    
+                    <td>Morning</td>
+                    <td>Afternoon</td>
+                    
+                </tr>
+                <tr class="forresident">
+                    <td>For Residents</td>
+                    <td>8AM - 11AM</td>
+                    <td>1PM - 4PM</td>
+                    <td>7$ per Month</td>
+
+
+                </tr>
+
+                <tr class="forbusiness">
+                    <td>For Business</td>
+                    <td>8AM - 11AM</td>
+                    <td>1PM - 4PM</td>
+                    <td>100$ per Month</td>
+
+                </tr>
+                
+            </table>
+        </div>
+        <div class="card">
+            <h3>Basic Information Form</h3>
+            <div>
+                <form>
+                    <div>
+                        <label id="name">Name<span style="color: red;"> *</span></label>
+                    </div>
+                    <div>
+                        <input type="text" size="35">
+                    </div>
+                    <br>
+                    <div>
+                        <label id="email">Email<span style="color: red;"> *</span></label>
+                    </div>
+                    <div>
+                        <input type="email" size="35">
+                    </div>
+                    <br>
+                     <div>
+                        <label id="password">Password<span style="color: red;"> *</span></label>
+                    </div>
+                    <div>
+                        <input type="password" size="35">
+                    </div>
+                    <br>
+                     <div>
+                        <label id="uploadfile">Upload File<span style="color: red;"> *</span></label>
+                    </div>
+                    <div class="inputfilebox">
+                        <input type="file" size="35">                        
+                    </div>
+                    <br>
+                    <br>
+                    <div class="buttongroup">
+                        <input style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;" id="submitf1" type="submit" value="Submit">
+                        <input style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;" type="reset" value="Reset">
+                        
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Survey Form</h3>
+            <form>
+                <div>
+                    <label id="choosecourse">Choose Your Status<span style="color: red;"> *</span></label>
+                </div>
+                <div>
+                    <select>
+                        <option>--select--</option>
+                        <option>Residents</option>
+                        <option>Businesses</option>
+                    </select>
+                </div>
+                <div>
+                <br>
+                    <label for="text" name="shift">PickUp Shift</label>
+                </div>
+                <div>
+                    <input type="radio" id="morningshift" name="shift" value="Morning Shift">
+                    <label>Morning Shift</label>
+                    <input type="radio" id="afternoonshift" name="shift" value="Afternoon Shift">
+                    <label>Afternoon Shift</label>
+                </div><br>
+
+                <div>
+                    <label>PickUp Day</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="day1" name="day1" value="Monday">
+                    <label for="day1">Monday</label><br>
+                    <input type="checkbox" id="day2" name="day2" value="Wednesday">
+                    <label for="day2">Wednesday</label><br>
+                    <input type="checkbox" id="day3" name="day3" value="Weekends">
+                    <label for="day3">Weekends</label><br>    
+                </div><br>
+                <div>
+                    <label id="phone">Phone<span style="color: red;"> *</span></label>
+                </div>
+                <div>
+                    <input type="tel" size="35">
+                </div>
+                <div>
+                    <label id="message">Message</label>
+                </div>
+                <div>
+                    <textarea id="message" name="message"></textarea>
+                </div><br>
+                <div>
+                    <input style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;" id="submitf1"type="submit" value="Send">
+                </div>
+            </form>
+        </div>
+        </div>
+    </main>
+    
+</body>
+</html>
+

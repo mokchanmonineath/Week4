@@ -1,0 +1,64 @@
+header {
+    background-color:#588157;
+    color:whitesmoke;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 40px;
+    border-radius: 0 0 30px 30px;
+}
+
+body {
+    background-color:white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+table {
+    color:whitesmoke;
+    width: 100%;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    color: #588157;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.inputfilebox {
+    border: 1px solid;
+    border-radius: 6px;
+    padding: 6px 10px;
+    display: inline-block;
+
+}
+
+.card {
+    background-color: #e9f5db;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 30px rgba(80, 98, 55, 0.42);
+    align-content: center;
+    line-height: 1.6;
+}
+
+.forresident {
+    background-color: whitesmoke;
+    color:#588157;
+}
+
+.forbusiness {
+    background-color: whitesmoke;
+    color:#588157; 
+}
+
+
+
+
+
+
+
+
+
+
+
