@@ -19,9 +19,13 @@ table {
 }
 
 h2 {
-    text-align: center;
+    text-align: left;
     color: #588157;
     font-family: 'Times New Roman', Times, serif;
+}
+
+.buttongroup {
+    margin-top: 20px;
 }
 
 .inputfilebox {
@@ -51,6 +55,29 @@ h2 {
     background-color: whitesmoke;
     color:#588157; 
 }
+
+.image2 {
+    width: 20%;
+    clip-path: circle(50%);
+}
+
+.image3 {
+    width: 300px;
+    height: 180px;
+    border-radius: 50%;
+}
+
+.form1 {
+    line-height: 2;
+}
+.pickupday{
+    display: flex;
+    gap: 5px;
+}
+
+
+
+
 
 
 

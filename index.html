@@ -1,37 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-<link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-<title>WeRecyle</title>
+    <title>WeRecyle</title>
     <header>
         <h1>WeRecycle</h1>
         <p>First Ever Formal Recyler in Phnom Penh City</p>
-    </header><br>    
+    </header><br>
     <main>
         <div class="card">
-            <h2>Our Activity</h2>
-            <img src="Recycle poster.jpeg" width="500px" height="700px">
+            <h2>Image Section</h2>
+            <img src="https://i1-c.pinimg.com/control1/736x/f8/00/be/f800bea4f45729f2edb06830c44482c9.jpg" width="300px"
+                height="170px">
         </div>
         <div class="card">
+            <h2>Circle Image</h2>
+            <img class="image2" src="https://i1-c.pinimg.com/1200x/75/23/40/752340a4fbba3477c55c8f126562bcdc.jpg">
+        </div>
+        <div class="card">
+            <h2>Oval Image</h2>
+            <img class="image3"
+                src="https://i1-c.pinimg.com/control1/1200x/36/c3/de/36c3de0a1224b8becd277ff9580baad7.jpg">
+        </div>
+        <div class="card">
+            <h2>Advanced Table</h2>
 
             <table style="background-color: #7da17c;" border="1" cellspacing="0" cellpadding="8" bordercolor="#283618">
-                <tr>                                       
+                <tr>
                     <th rowspan="2">Type</th>
                     <th colspan="2">PickUp Time</th>
                     <th rowspan="2">Price</th>
-                </tr> 
+                </tr>
                 <tr>
-                    
+
                     <td>Morning</td>
                     <td>Afternoon</td>
-                    
+
                 </tr>
                 <tr class="forresident">
                     <td>For Residents</td>
@@ -49,52 +61,56 @@
                     <td>100$ per Month</td>
 
                 </tr>
-                
+
             </table>
         </div>
         <div class="card">
-            <h3>Basic Information Form</h3>
+            <h2>Form 1: Basic Info</h2>
             <div>
-                <form>
+                <form class="form1">
                     <div>
-                        <label id="name">Name<span style="color: red;"> *</span></label>
+                        <label for="name">Name<span style="color: red;"> *</span></label>
                     </div>
+
                     <div>
-                        <input type="text" size="35">
+                        <input type="text" id="name">
                     </div>
-                    <br>
+
                     <div>
-                        <label id="email">Email<span style="color: red;"> *</span></label>
-                    </div>
-                    <div>
-                        <input type="email" size="35">
-                    </div>
-                    <br>
-                     <div>
-                        <label id="password">Password<span style="color: red;"> *</span></label>
+                        <label for="email">Email<span style="color: red;"> *</span></label>
                     </div>
                     <div>
-                        <input type="password" size="35">
+                        <input type="email" id="email">
                     </div>
-                    <br>
-                     <div>
-                        <label id="uploadfile">Upload File<span style="color: red;"> *</span></label>
+                
+                    <div>
+                        <label for="password">Password<span style="color: red;"> *</span></label>
+                    </div>
+                    <div>
+                        <input type="password" id="password">
+                    </div>
+                    
+                    <div>
+                        <label for="uploadfile">Upload File<span style="color: red;"> *</span></label>
                     </div>
                     <div class="inputfilebox">
-                        <input type="file" size="35">                        
+                        <input type="file" id="uploadfile">
                     </div>
-                    <br>
-                    <br>
+                    
                     <div class="buttongroup">
-                        <input style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;" id="submitf1" type="submit" value="Submit">
-                        <input style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;" type="reset" value="Reset">
-                        
+                        <input
+                            style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;"
+                            id="submitf1" type="submit" value="Submit">
+                        <input
+                            style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;"
+                            type="reset" value="Reset">
+
                     </div>
                 </form>
             </div>
         </div>
         <div class="card">
-            <h3>Survey Form</h3>
+            <h2>Form 2: Survey Form</h2>
             <form>
                 <div>
                     <label id="choosecourse">Choose Your Status<span style="color: red;"> *</span></label>
@@ -106,27 +122,28 @@
                         <option>Businesses</option>
                     </select>
                 </div>
-                <div>
                 <br>
-                    <label for="text" name="shift">PickUp Shift</label>
-                </div>
                 <div>
+                    <label for="text" name="shift">PickUp Shift </label>
+                </div>
+                <div>   
                     <input type="radio" id="morningshift" name="shift" value="Morning Shift">
-                    <label>Morning Shift</label>
+                    <label for="morningshift">Morning Shift</label>
                     <input type="radio" id="afternoonshift" name="shift" value="Afternoon Shift">
-                    <label>Afternoon Shift</label>
+                    <label for="afternoonshift">Afternoon Shift</label>
                 </div><br>
 
+
                 <div>
-                    <label>PickUp Day</label>
+                    <label for="text" name="day">PickUp Day</label>
                 </div>
-                <div>
-                    <input type="checkbox" id="day1" name="day1" value="Monday">
+                <div class="pickupday">
+                    <input type="checkbox" id="day1" name="day" value="Monday">
                     <label for="day1">Monday</label><br>
-                    <input type="checkbox" id="day2" name="day2" value="Wednesday">
+                    <input type="checkbox" id="day2" name="day" value="Wednesday">
                     <label for="day2">Wednesday</label><br>
-                    <input type="checkbox" id="day3" name="day3" value="Weekends">
-                    <label for="day3">Weekends</label><br>    
+                    <input type="checkbox" id="day3" name="day" value="Weekends">
+                    <label for="day3">Weekends</label><br>
                 </div><br>
                 <div>
                     <label id="phone">Phone<span style="color: red;"> *</span></label>
@@ -141,14 +158,15 @@
                     <textarea id="message" name="message"></textarea>
                 </div><br>
                 <div>
-                    <input style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;" id="submitf1"type="submit" value="Send">
+                    <input
+                        style="color: white; background-color: #7da17c; border-color: white; border-radius: 5px; padding: 4px; width: 70px;"
+                        id="submitf1" type="submit" value="Send">
                 </div>
             </form>
         </div>
         </div>
-        <p>temporary test line on my new branch</p>
     </main>
-    
-</body>
-</html>
 
+</body>
+
+</html>
